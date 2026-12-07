@@ -2,7 +2,7 @@
 
 const PROJECTS = [
   // 3D
-  { title:"My Melody", desc:"Персонаж в стиле Sanrio. Мягкие формы, чистый силуэт, проработанная голова и аксессуары. Готова для стилизованных сцен и персонажных портфолио.", model:"models/mel2.glb", poster:"images/3d/mel2.webp", mb:1.4, cat:"3D", tags:["3ds Max","Character"] },
+  { title:"My Melody", desc:"Персонаж в стиле Sanrio. Мягкие формы, чистый силуэт, проработанная голова и аксессуары. Готова для стилизованных сцен и персонажных портфолио.", model:"models/mel2.glb", poster:"images/3d/1q.png", mb:1.4, cat:"3D", tags:["3ds Max","Character"] },
   { title:"Тактический нож", desc:"Компактный нож с эргономичной рукоятью и реалистичным металлом. Подходит для survival-сцен и детализированного реквизита.", model:"models/kn.glb", poster:"images/3d/kn.webp", mb:0.8, cat:"3D", tags:["3ds Max","Props"] },
   { title:"Кола & Напитки", desc:"Пара банок с точной передачей фирменных цветов и бликов. Готовы к ритейл-визуализации и игровым сценам.", model:"models/kolala.glb", poster:"images/3d/kolala.webp", mb:0.7, cat:"3D", tags:["3ds Max","Props"] },
   { title:"Грибы", desc:"Набор органических моделей с естественными формами и цветами. Для экстерьера, флоры и макро-сцен.", model:"models/ggg.glb", poster:"images/3d/ggg.webp", mb:0.1, cat:"3D", tags:["3ds Max","Nature"] },
