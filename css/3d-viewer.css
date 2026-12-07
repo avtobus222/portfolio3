@@ -1,0 +1,23 @@
+/* Страница 3D: большой просмотр модели и панель управления */
+
+/* === 3D: модель видна целиком, панель управления под моделью, не поверх === */
+.stage3{--bar:84px;min-height:clamp(520px,68vh,800px)}
+#sv{inset:0 0 var(--bar) 0!important;height:calc(100% - var(--bar))!important;width:100%}
+.holo{bottom:var(--bar)!important}
+.stbar{left:12px!important;right:12px!important;bottom:12px!important;min-height:calc(var(--bar) - 24px);box-sizing:border-box}
+.stage3::after{bottom:calc(var(--bar) + 6px)!important}
+@media(max-width:900px){.show,.arc,.dual{grid-template-columns:1fr}.stage3{--bar:128px}}
+
+/* картинка-превью в большом просмотре и кнопка загрузки модели */
+.svp{position:absolute;left:0;right:0;top:0;height:calc(100% - var(--bar));width:100%;object-fit:contain;padding:18px 18px 6px;box-sizing:border-box;transition:opacity .35s;pointer-events:none}
+.svl{position:absolute;left:0;right:0;bottom:calc(var(--bar) + 18px);z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 20px;text-align:center}
+.svl small{max-width:420px;font-size:12.5px;line-height:1.4;color:var(--mut)}
+.svl .btn{padding:13px 26px}
+.svl .btn:disabled{opacity:.7;cursor:wait}
+#sv{transition:opacity .35s}
+@media(max-width:900px){.svp{padding:10px}}
+
+.i3f{width:100%;margin:12px 0 0;display:grid;gap:0}
+.i3f div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.i3f dt{color:var(--mut);font-size:14px}.i3f dd{margin:0;font:600 14px var(--d);color:#fff}
+.i3h{margin:auto 0 0;padding-top:16px;font-size:13.5px;line-height:1.55;color:var(--mut)}
